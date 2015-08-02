@@ -1,7 +1,8 @@
-This is a description of what the report is intended to do, at the time of writing there is just about no working code
+This is a description of what the report is intended to do. Moodle report to show a list of students along the left hand side and the BTEC graded assignments for columns. Only BTEC graded assignments will be shown, other assignments will be filtered out.
 
-Moodle report to show a list of students along the left hand side and the BTEC graded assignments for columns. Only BTEC graded assignments will be shown, other assignments will be filtered out.
+Across the top of the report are the names of assignments followed by the criteria (e.g. P1,P2, M1, D1 etc). Under the name of the assignment it will show if the student has attempted it and what the current grade is. The key to the status is != New Submission,N=Not Submitted, A=Achieved,R=Referred.
 
-Two modes of display compact and detailed. In compact display it shows only the overall Grade achieved for the assignment (R,P,M,D). In detailed mode it shows all criteria (e.g. P1,P2, M1,M2) and if the student has achieved those criteria as Y for Yes, No for Not yet and R for Referred, i.e. submitted but sent back for more work. The summary column on the far right after the final assignment shows the overall grade achieved on the course so far. 
+The summary column on the far right after the final assignment shows the overall grade achieved on the course so far. The summary column will be subtractive. So if you have a distinction on Assignment 1 but have yet to submit work for other assignments you are assumed to currently be on for a distinction.
 
-The report should be exportable, i.e. into Excel or CSV formats.
+Things that won't be available in release 1
+No exporting to other formats.
