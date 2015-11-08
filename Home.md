@@ -14,5 +14,5 @@ The summary column on the far right after the final assignment shows the overall
 The report will not be visible to students, only tutors (the purpose is to give them an overview of progress)
 
 
-Things that won't be available in release 1
-No exporting to other formats.
+Things that won't be available in release 1:
+No exporting to other formats (e.g. no support for Excel, or CSV formats)
